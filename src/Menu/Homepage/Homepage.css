@@ -1,0 +1,382 @@
+/*slider section*/
+.carouselsection img{
+    height: 80vh;
+    width: 100%;
+}
+.carouselsection h3,p{
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+.carouselsection p{
+    color: white;
+}
+/*feature*/
+.featuresec{
+    padding: 70px 0px;
+    line-height: 2.1;
+}
+.featuresec p{
+    color: black;
+    font-size: 25px;
+    font-weight: 400;
+}
+.featuresec h5{
+    padding-top: 15px;
+    font-size: 25px;
+    font-weight: 600;
+}
+.featureline{
+    width: 40px;
+    height: 4px;
+    background: #57e01c;
+    margin: 10px auto 0px;
+}
+.featuresec span{
+    display: flex;
+    flex-direction: column;
+    font-size: 60px;
+    text-align: center;
+    color: #042b38;
+    align-items: center;
+    display: flex;
+    background-color: #57e01c;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 0;
+    justify-content: center;
+}
+.featuresec{
+    text-align: center;
+    margin: 20px;
+}
+.featuresec span:hover{
+    color: black;
+    transition: all 0.3s ease-in-out;
+}
+/*Servicepage*/
+.servicesec{
+    margin-bottom: 70px;
+    background-color: #777;
+}
+.servicesec img{
+    object-fit: cover;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.servicesec h3,p{
+    text-align: center;
+    color: black;
+}
+.servicesec .sectionrightpart{
+    padding: 20px 0px;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin: 40px 0px;
+}
+.servicesec ul li{
+    list-style-type: none;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 0px;
+    margin: 0px;
+    text-align: left;
+}
+.lineservice{
+    width: 58px;
+    height: 6px;
+    background: rgba(39, 38, 38, 0.681);
+    margin: 8px auto 0;
+}
+/*repairservice section*/
+
+.repairsection{
+    margin: 70px 0px;
+}
+.repairsection p{
+    text-align: center;
+    padding: 15px 0px;
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+}
+.repairsection h2{
+    padding-top: 5px;
+    font-size: 25px;
+    font-weight: 600;
+}
+.repairsection img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.repairimg{
+    display: flex;
+}
+.repairsection{
+    margin: 20px 0px;
+}
+/*overview page*/
+.overviewsec {
+  text-align: center;
+  margin: 70px;
+}
+.overviewsec h3 {
+  text-align: center;
+}
+
+.overviewsec p {
+  color: black;
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+  padding: 15px 0px;
+}
+
+.feature-box {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.feature-box h4 {
+  margin-bottom: 10px;
+}
+
+.feature-box .row {
+  align-items: flex-start;
+}
+
+.overviewsec span {
+  display: flex;
+  flex-direction: column;
+  font-size: 60px;
+  text-align: center;
+  color: #042b38;
+  align-items: center;
+  background-color: #57e01c;
+  width: 100px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0;
+  justify-content: center;
+}
+
+.feature-box p {
+  margin: 0;
+  text-align: left;
+}
+
+.overviewsec span:hover {
+  color: black;
+  transition: all 0.3s ease-in-out;
+}
+
+/*picture*/
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.hover-text{
+    position: absolute;
+    inset: 0;
+    display: none;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+}
+.image-container:hover .hover-text{
+    display: flex;
+}
+.image-container:hover img{
+      filter: brightness(60%);
+}
+.picturecontainer{
+    display: flex;
+}
+
+/*popularsection*/
+.linepopular{
+    width: 48px;
+    height: 5px;
+    margin-right: auto;
+    background: #57e01c;
+}
+.popularsec{
+    margin: 70px 0px;
+}
+.popularsec p{
+    text-align: justify;
+    margin: 10px 0px;
+}
+.popularsec h3{
+    text-align: left;
+}
+.popularsec p{
+    color: black;
+    font-size: 20px !important;
+    font-weight: 400;
+}
+.popularsec h2{
+    padding-top: 5px;
+    font-size: 25px;
+    font-weight: 600;
+}
+/*about*/
+.carousel-caption.aboutcontent p {
+    color: white;
+    text-align: center;
+}
+.about-bg {
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    position: relative;
+}
+.aboutcontent {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    font-size: 30px;
+}
+.aboutcontent p{
+     color: white;
+     text-align: center;
+    font-size: 25px !important;
+}
+.abouticon{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid black;
+    display: inline-flex;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 15px;
+    align-items: center;
+    justify-content: center;
+}
+/* Small devices: 320px to 480px */
+@media (min-width: 320px) and (max-width: 480px) {
+
+    /* Slider section */
+    .carouselsection img {
+        height: 50vh;
+    }
+    .carouselsection h3, .carouselsection p {
+        font-size: 18px;
+    }
+
+    /* Feature section */
+    .featuresec h2 {
+        font-size: 20px;
+    }
+    .featuresec p {
+        font-size: 16px;
+    }
+    .featuresec span {
+        width: 70px;
+        height: 70px;
+        font-size: 40px;
+    }
+
+    /* Service section */
+    .servicesec {
+        margin: 10px 0;
+    }
+    .servicesec h3, .servicesec p {
+        font-size: 16px;
+    }
+    .servicesec ul li {
+        font-size: 16px;
+    }
+    .servicesec .sectionrightpart {
+        margin: 20px 0;
+        padding: 10px 0;
+    }
+
+    /* Repair section */
+    .repairsection h2 {
+        font-size: 20px;
+    }
+    .repairsection p {
+        font-size: 16px;
+    }
+    .repairimg {
+        display: flex;
+        flex-direction: column; 
+        gap: 10px;             
+        align-items: center;
+        justify-content: center;
+    }
+    /* Overview section */
+    .overviewsec h2 {
+        font-size: 20px;
+    }
+    .overviewsec p {
+        font-size: 16px;
+    }
+    .overviewsec span {
+        width: 70px;
+        height: 70px;
+        font-size: 40px;
+    }
+
+    /* Picture section */
+    .image-container {
+        height: 180px;
+    }
+    .hover-text {
+        font-size: 18px;
+    }
+    .picturecontainer {
+        flex-direction: column;
+    }
+
+    /* Popular section */
+    .popularsec h2 {
+        font-size: 20px;
+    }
+    .popularsec h3 {
+        font-size: 18px;
+    }
+    .popularsec p {
+        font-size: 16px;
+    }
+    .linepopular {
+        width: 35px;
+        height: 4px;
+    }
+
+    /* About section */
+    .about-bg {
+        height: 40vh;
+        background-attachment: scroll; /* Fixed doesn't work well on small screens */
+    }
+    .aboutcontent p {
+        font-size: 14px;
+    }
+    .abouticon {
+        width: 60px;
+        height: 60px;
+        font-size: 40px;
+    }
+}
+
